@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-emacs-3d-inspection-theme-directory
 
 ## Build & Test
 
