@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-inspection-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D inspection theme directory
 
 ## Component contract
 
