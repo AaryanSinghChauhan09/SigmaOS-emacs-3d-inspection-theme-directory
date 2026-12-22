@@ -4,7 +4,7 @@ Emacs 3D inspection theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-inspection-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
