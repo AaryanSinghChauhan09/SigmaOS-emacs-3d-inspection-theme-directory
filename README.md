@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-inspection-theme-directory
 
-- **Description:** Emacs 3D inspection theme directory — SigmaOS component
+- **Description:** Emacs 3D inspection theme directory
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** `tests/` present
